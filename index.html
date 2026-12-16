@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Ume Kulsoom — Life Sciences background, developing skills in data analytics, data cleaning and reporting.">
+  <meta name="theme-color" content="#091226">
+  <title>Ume Kulsoom | Life Sciences & Data Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080f20;--panel:#101b30;--panel2:#0c172b;--line:#24334c;--text:#edf3fb;--muted:#a7b4c7;--cyan:#50d8e8;--gold:#f3ca57;--green:#54d6aa;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#12304a 0,transparent 35%),var(--bg);color:var(--text);font-family:"DM Sans",Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    .mono,.eyebrow,.tag{font-family:"DM Mono",monospace}.mono{letter-spacing:.08em}
+    header{position:sticky;top:0;z-index:10;background:#080f20eF;backdrop-filter:blur(14px);border-bottom:1px solid #26354c}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:800}.mark{width:39px;height:39px;border:1px solid #398b9d;border-radius:13px;display:grid;place-items:center;color:var(--cyan);background:#10283b;font-size:19px}.brand small{display:block;color:var(--cyan);font:11px "DM Mono";letter-spacing:.12em;margin-top:1px}
+    nav{display:flex;gap:24px;color:var(--muted);font-size:13px}nav a:hover,.textlink:hover{color:var(--cyan)}.navcta{padding:10px 16px;border:1px solid #3c7185;border-radius:10px;color:var(--cyan);font-size:13px}
+    .hero{padding:94px 0 76px;display:grid;grid-template-columns:1.35fr .65fr;gap:45px;align-items:center}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:.16em;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.055em;margin:18px 0 20px}.hero h1 span{color:var(--gold)}.lead{font-size:18px;color:#c0cada;max-width:690px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 19px;border-radius:11px;font-weight:700;font-size:14px;border:1px solid var(--line)}.primary{background:#087e98;border-color:#1599b0;color:white}.primary:hover{background:#0996ae}.secondary:hover{border-color:var(--cyan);color:var(--cyan)}
+    .hero-card{border:1px solid #31506a;background:linear-gradient(145deg,#13283c,#0e1a2d);border-radius:22px;padding:25px;box-shadow:0 20px 70px #0005}.orb{width:68px;height:68px;border-radius:20px;background:#102f42;border:1px solid #2e8495;display:grid;place-items:center;color:var(--cyan);font-size:30px;margin-bottom:20px}.hero-card h3{margin:0 0 8px;color:var(--gold);font-size:18px}.hero-card p{margin:0;color:var(--muted);font-size:14px}.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}.mini{background:#091427;border:1px solid #24364d;padding:12px;border-radius:12px}.mini strong{display:block;color:var(--cyan);font-size:17px}.mini span{color:var(--muted);font-size:11px}
+    section{padding:66px 0;border-top:1px solid #1d2a40}.section-head{max-width:720px;margin-bottom:30px}.section-head h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.035em;line-height:1.15;margin:10px 0}.section-head p{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(155deg,#111e33,#0c1729);border:1px solid var(--line);border-radius:17px;padding:22px}.card h3{font-size:18px;margin:12px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}.iconbox{width:43px;height:43px;border-radius:12px;background:#103044;color:var(--cyan);display:grid;place-items:center;font-size:20px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:17px}.tag{font-size:10px;color:#b9dbe2;background:#152c40;border:1px solid #25475b;padding:5px 8px;border-radius:7px}.status{display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);background:#392f1b;border:1px solid #66552b;padding:4px 8px;border-radius:20px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:28px}.about p{color:var(--muted)}.principles{display:grid;gap:10px}.principle{padding:14px 16px;border-left:2px solid var(--cyan);background:#101b2d;border-radius:0 10px 10px 0;color:#c5d0df;font-size:14px}
+    .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.skill{background:#101b2d;border:1px solid var(--line);border-radius:14px;padding:18px}.skill h3{margin:0 0 8px;font-size:16px}.skill p{margin:0;color:var(--muted);font-size:13px}.notice{border:1px solid #66552b;background:#211d17;color:#dfd1a6;padding:15px 17px;border-radius:12px;font-size:13px;margin-top:20px}
+    .lab{background:#080f1e;border:1px solid #2b4860;border-radius:18px;padding:22px}.labtop{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap}.labtop h3{margin:0;color:var(--gold)}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.controls button{background:#17263b;color:var(--text);border:1px solid #34445b;padding:9px 12px;border-radius:9px;cursor:pointer}.controls button.active{background:#087e98;border-color:#22c0d0}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.metric{background:#101b2d;border:1px solid #263951;border-radius:12px;padding:14px}.metric small{color:var(--muted)}.metric strong{display:block;font-size:24px;color:var(--cyan);margin-top:3px}.bars{height:170px;display:flex;align-items:end;gap:10px;padding:15px 4px 0;border-bottom:1px solid #33445b;margin-top:20px}.barwrap{flex:1;text-align:center;color:var(--muted);font-size:10px}.bar{background:linear-gradient(180deg,#54d9e8,#087e98);border-radius:6px 6px 0 0;min-height:5px}.labnote{font-size:12px;color:var(--muted);margin:15px 0 0}
+    .contact{display:flex;justify-content:space-between;gap:25px;align-items:center;background:linear-gradient(120deg,#102b40,#111b30);border:1px solid #31536a;border-radius:20px;padding:28px}.contact h2{margin:0 0 8px;font-size:30px}.contact p{margin:0;color:var(--muted)}footer{padding:28px 0;color:#8492a8;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){nav{display:none}.hero{grid-template-columns:1fr;padding:65px 0 55px}.hero-card{max-width:520px}.grid{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:540px){.wrap{width:min(100% - 28px,var(--max))}.grid,.skills{grid-template-columns:1fr}.hero h1{font-size:46px}.lead{font-size:16px}.metrics{grid-template-columns:1fr}.metric{display:flex;align-items:center;justify-content:space-between}.metric strong{font-size:20px}.nav{height:66px}.brand{font-size:14px}.hero{padding-top:52px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><span class="mark">↗</span><span>UME KALSOOM<small>LIFE SCIENCES × DATA ANALYTICS</small></span></a>
+  <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#lab">Sample Lab</a><a href="#contact">Contact</a></nav>
+  <a class="navcta" href="#projects">Explore work ↗</a>
+</div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Life Sciences · Data Analytics · Reporting</div>
+      <h1>Ume <span>Kalsoom.</span></h1>
+      <p class="lead">An MSc Life Sciences graduate building practical data analytics skills. I’m interested in making scientific and operational data easier to understand through careful cleaning, exploration and clear reporting.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">Explore projects&nbsp; →</a>
+        <a class="btn secondary" href="#contact">Connect with me</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <div class="orb">▥</div><h3>Curiosity meets evidence.</h3>
+      <p>My academic foundation in Life Sciences shapes the questions I ask. My developing analytics toolkit helps me explore data and communicate what it shows.</p>
+      <div class="mini-stats">
+        <div class="mini"><strong>Life Sciences</strong><span>Academic foundation</span></div>
+        <div class="mini"><strong>Data Analytics</strong><span>Developing practice</span></div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">01 / About</div><h2>Understanding the subject behind the data.</h2><p>I bring a scientific perspective to my developing journey in data analytics.</p></div>
+    <div class="about">
+      <div><p>I hold an MSc in Life Sciences with an academic background in Zoology. I am now building practical skills in data handling, analysis and visualization, with a particular interest in biological, healthcare and research-related datasets.</p><p>My approach is to learn by doing: understand the question, inspect the data, document cleaning decisions, analyse carefully and communicate findings without overstating what the data can tell us.</p></div>
+      <div class="principles">
+        <div class="principle"><b>Scientific thinking</b><br>Ask clear questions and respect evidence.</div>
+        <div class="principle"><b>Transparent analysis</b><br>Document assumptions, limitations and data preparation.</div>
+        <div class="principle"><b>Human-readable reporting</b><br>Turn analysis into explanations people can use.</div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">02 / Toolkit</div><h2>Skills I’m building.</h2><p>This section distinguishes current learning from demonstrated project experience. It will be updated as I complete and publish work.</p></div>
+    <div class="skills">
+      <article class="skill"><div class="iconbox">▦</div><h3>Excel</h3><p>Building foundations in spreadsheet organization, formulas, sorting, filtering and data summaries.</p><div class="tags"><span class="tag">Foundational practice</span><span class="tag">Learning</span></div></article>
+      <article class="skill"><div class="iconbox">Py</div><h3>Python & Pandas</h3><p>Beginning Python and learning how Series and DataFrames represent and organize tabular data.</p><div class="tags"><span class="tag">Python basics</span><span class="tag">Pandas foundations</span></div></article>
+      <article class="skill"><div class="iconbox">R</div><h3>R & Statistics</h3><p>Early practice with R and introductory statistical testing, including t-test concepts.</p><div class="tags"><span class="tag">Beginner practice</span><span class="tag">RStudio</span></div></article>
+      <article class="skill"><div class="iconbox">▤</div><h3>Data Visualization & BI</h3><p>Developing an understanding of how charts, summaries and dashboards communicate patterns.</p><div class="tags"><span class="tag">Learning pathway</span><span class="tag">Power BI next</span></div></article>
+    </div>
+    <div class="notice"><b>Transparency note:</b> SQL, advanced Python automation and production Power BI reporting are not presented as established skills here. They can be added when supported by completed work.</div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">03 / Selected work</div><h2>Projects in progress.</h2><p>These are clearly labelled learning projects and planned case studies. Published project links and results will be added after the work is completed and checked.</p></div>
+    <div class="grid">
+      <article class="card"><div class="iconbox">01</div><span class="status">In progress</span><h3>Spreadsheet Data Cleaning</h3><p>A practice case study focused on inspecting a messy dataset, identifying inconsistencies, documenting corrections and producing a clean table.</p><div class="tags"><span class="tag">Excel</span><span class="tag">Data quality</span></div></article>
+      <article class="card"><div class="iconbox">02</div><span class="status">In progress</span><h3>Python & Pandas Foundations</h3><p>A beginner notebook exploring Series, DataFrames, column selection, data types and basic inspection of tabular data.</p><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Jupyter / Colab</span></div></article>
+      <article class="card"><div class="iconbox">03</div><span class="status">Planned</span><h3>Biological Data Exploration</h3><p>A future analysis using a suitable public or synthetic biological dataset, with clear methods, visualizations and limitations.</p><div class="tags"><span class="tag">Life Sciences</span><span class="tag">R</span><span class="tag">Exploratory analysis</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="lab"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">04 / Interactive demonstration</div><h2>Sample data lab.</h2><p>Explore a small synthetic dataset. This is a front-end demonstration—not patient data, a clinical tool or evidence of a completed client project.</p></div>
+    <div class="lab">
+      <div class="labtop"><h3>Sample weekly activity</h3><span class="status">Synthetic data</span></div>
+      <div class="controls" role="group" aria-label="Choose sample metric"><button class="active" data-mode="steps">Daily steps</button><button data-mode="sleep">Sleep hours</button><button data-mode="focus">Study hours</button></div>
+      <div class="metrics"><div class="metric"><small>7-day average</small><strong id="avg">6,457</strong></div><div class="metric"><small>Highest day</small><strong id="high">8,200</strong></div><div class="metric"><small>Lowest day</small><strong id="low">4,800</strong></div></div>
+      <div class="bars" id="bars" aria-label="Bar chart of sample values"></div>
+      <p class="labnote" id="labnote">Illustrative values only. No personal or clinical measurements are used.</p>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact"><div><div class="eyebrow">05 / Contact</div><h2>Let’s connect.</h2><p>Open to learning opportunities, collaboration and entry-level conversations in data analytics.</p></div>
+      <div class="hero-actions">
+        <a class="btn primary" href="https://www.linkedin.com/in/ume-kulsoom-79440444b/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn secondary" href="https://github.com/kulsoomume189-ui" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Ume Kalsoom. All rights reserved.</span><span>Built with clarity, curiosity and evidence.</span></div></footer>
+<script>
+  const samples={steps:{label:"Daily steps",values:[4800,6200,7100,5900,8200,6800,6200],unit:"steps",fmt:v=>Math.round(v).toLocaleString("en-US")},sleep:{label:"Sleep hours",values:[6.2,7.1,6.8,7.5,5.9,7.3,6.6],unit:"hours",fmt:v=>v.toFixed(1)+" h"},focus:{label:"Study hours",values:[1.0,1.5,2.0,1.25,2.25,1.75,1.5],unit:"hours",fmt:v=>v.toFixed(2)+" h"}};
+  const days=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];let mode="steps";
+  function render(){const d=samples[mode],v=d.values,avg=v.reduce((a,b)=>a+b,0)/v.length;document.getElementById("avg").textContent=d.fmt(avg);document.getElementById("high").textContent=d.fmt(Math.max(...v));document.getElementById("low").textContent=d.fmt(Math.min(...v));document.getElementById("bars").innerHTML=v.map((n,i)=>`<div class="barwrap"><div class="bar" style="height:${Math.max(5,n/Math.max(...v)*125)}px"></div>${days[i]}</div>`).join("");document.getElementById("labnote").textContent=`${d.label}: illustrative synthetic values for a seven-day sample. These figures are not real measurements.`}
+  document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>{mode=b.dataset.mode;document.querySelectorAll("[data-mode]").forEach(x=>x.classList.toggle("active",x===b));render()}));document.getElementById("year").textContent=new Date().getFullYear();render();
+</script>
+</body></html>
